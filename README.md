@@ -1,7 +1,16 @@
+
+
 craigslist-python-car
 =====================
 
 Python library to get cars from craigslist. Filter by date posting, mileage, odometer, year, price.
+
+Dependencies
+------------
+Install the required third-party libraries using pip:
+~~~ sh
+$ pip install requests beautifulsoup4 python-dateutil
+~~~
 
 Usage
 -----
